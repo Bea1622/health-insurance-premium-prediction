@@ -219,3 +219,32 @@ Professional interests:
 ---
 
 *Academic Project | Business Analytics Portfolio*
+
+---
+
+## Data Visualizations
+
+### 1. Insurance Premium Distribution
+
+This visualization shows the distribution and frequency
+of insurance premium values across the dataset.
+
+![Premium Distribution](premium_distribution.png)
+
+### 2. Correlation Analysis
+
+This heatmap illustrates statistical relationships between
+numerical variables within the dataset.
+
+![Correlation Heatmap](correlation_heatmap.png)
+
+### 3. Health and Lifestyle Factors
+
+This analysis explores relationships involving BMI,
+blood sugar levels, exercise frequency, mental health,
+and insurance premiums.
+
+![Health Factors Analysis](health_factors.png)
+
+These visualizations are taken from the original
+academic Python analysis.
